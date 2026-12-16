@@ -1,0 +1,43 @@
+REJECT v1 altered expiry | self quorum
+REJECT v2 altered expiry | previous quorum
+REJECT v3 altered expiry | previous quorum
+REJECT v3 skipped predecessor | sequence
+REJECT v4 altered expiry | previous quorum
+REJECT v4 skipped predecessor | sequence
+REJECT v5 altered expiry | previous quorum
+REJECT v5 skipped predecessor | sequence
+REJECT v6 altered expiry | previous quorum
+REJECT v6 skipped predecessor | sequence
+REJECT v7 altered expiry | previous quorum
+REJECT v7 skipped predecessor | sequence
+REJECT v8 altered expiry | previous quorum
+REJECT v8 skipped predecessor | sequence
+REJECT v9 altered expiry | previous quorum
+REJECT v9 skipped predecessor | sequence
+REJECT v10 altered expiry | previous quorum
+REJECT v10 skipped predecessor | sequence
+REJECT v5 2 old 3 new plus duplicates | previous quorum
+REJECT v5 3 old 2 new plus duplicates | self quorum
+ACCEPT 5 exactly 3+3
+REJECT v9 2 old 3 new plus duplicates | previous quorum
+REJECT v9 3 old 2 new plus duplicates | self quorum
+ACCEPT 9 exactly 3+3
+REJECT repeated ID | self quorum
+REJECT damaged signature at threshold | previous quorum
+REJECT short point | point encoding
+REJECT duplicate JSON | duplicate field
+KEY 1 2f64fb5eac0cf94dd39bb45308b98920055e9a0d8e012a7220787834c60aef97 True 5330d64c5e6be93dd8d118433cffec9a079aa7260706502b352f3f88ce8d03ff
+KEY 1 bdde902f5ec668179ff5ca0dabf7657109287d690bf97e230c21d65f99155c62 True 2a8a8a337969e9542b8e449bd6ec39e7ec305e7cdd1823feef16b86ff8331f01
+KEY 1 eaf22372f417dd618a46f6c627dbc276e9fd30a004fc94f9be946e73f8bd090b True 0673582046e91a71682393136788cb919fec710ff32f0405f8d6c1c4e353b32a
+KEY 1 f40f32044071a9365505da3d1e3be6561f6f22d0e60cf51df783999f6c3429cb True 56cf17e59dacce4f7e8c9066fa9d0f6850c038b3778aa3dad8764d3e3a76356b
+KEY 1 f505595165a177a41750a8e864ed1719b1edfccd5a426fd2c0ffda33ce7ff209 True e94c11193ffde323a900649a7e88e5ef153fbbe6a3bae6b6fa1dea55f4e2d681
+KEY 5 ff51e17fcf253119b7033f6f57512631da4a0969442afcf9fc8b141c7f2be99c True 5330d64c5e6be93dd8d118433cffec9a079aa7260706502b352f3f88ce8d03ff
+KEY 5 25a0eb450fd3ee2bd79218c963dce3f1cc6118badf251bf149f0bd07d5cabe99 True 0673582046e91a71682393136788cb919fec710ff32f0405f8d6c1c4e353b32a
+KEY 5 f5312f542c21273d9485a49394386c4575804770667f2ddb59b3bf0669fddd2f True 56cf17e59dacce4f7e8c9066fa9d0f6850c038b3778aa3dad8764d3e3a76356b
+KEY 5 7f7513b25429a64473e10ce3ad2f3da372bbdd14b65d07bbaf547e7c8bbbe62b True e94c11193ffde323a900649a7e88e5ef153fbbe6a3bae6b6fa1dea55f4e2d681
+KEY 5 2e61cd0cbf4a8f45809bda9f7f78c0d33ad11842ff94ae340873e2664dc843de True 982b189ef57e402bd5a68367ccfdcdb0b771460ee3db5c16c78f097f1df4e5ac
+KEY 9 3c344aa068fd4cc4e87dc50b612c02431fbc771e95003993683a2b0bf260cf0e True 5330d64c5e6be93dd8d118433cffec9a079aa7260706502b352f3f88ce8d03ff
+KEY 9 ec81669734e017996c5b85f3d02c3de1dd4637a152019fe1af125d2f9368b95e True 0673582046e91a71682393136788cb919fec710ff32f0405f8d6c1c4e353b32a
+KEY 9 1e1d65ce98b10addad4764febf7dda2d0436b3d3a3893579c0dddaea20e54849 True 56cf17e59dacce4f7e8c9066fa9d0f6850c038b3778aa3dad8764d3e3a76356b
+KEY 9 e2f59acb9488519407e18cbfc9329510be03c04aca9929d2f0301343fec85523 True e94c11193ffde323a900649a7e88e5ef153fbbe6a3bae6b6fa1dea55f4e2d681
+KEY 9 fdfa83a07b5a83589b87ded41f77f39d232ad91f7cce52868dacd06ba089849f True 982b189ef57e402bd5a68367ccfdcdb0b771460ee3db5c16c78f097f1df4e5ac
